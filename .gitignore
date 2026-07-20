@@ -1,0 +1,64 @@
+# ===========================
+# Build artifacts
+# ===========================
+bin/
+obj/
+
+# ===========================
+# User-specific files
+# ===========================
+*.user
+*.rsuser
+*.suo
+
+# ===========================
+# IDE settings
+# ===========================
+.vs/
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# ===========================
+# Logs
+# ===========================
+*.log
+
+# ===========================
+# OS generated files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Local configuration
+# ===========================
+appsettings.Development.json
+
+# Ignore the real configuration if it contains secrets
+appsettings.json
+
+# Keep the example configuration
+!appsettings.Example.json
+
+# ===========================
+# NuGet
+# ===========================
+*.nupkg
+packages/
+
+# ===========================
+# Test results
+# ===========================
+TestResults/
+coverage/
+*.coverage
+
+# ===========================
+# Publish output
+# ===========================
+publish/
